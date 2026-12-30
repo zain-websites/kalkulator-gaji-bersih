@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://kalkulator-gaji-bersih.pages.dev/sitemap.xml
+Sitemap: https://kalkulator-gaji-bersih-2lv.pages.dev/sitemap.xml
